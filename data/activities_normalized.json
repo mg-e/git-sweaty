@@ -4431,5 +4431,18 @@
     "start_date_local": "2026-11-26T14:37:08Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21161147563",
+    "moving_time": 1959.0,
+    "name": "Afternoon Tennis",
+    "raw_activity_type": "Workout",
+    "raw_type": "Tennis",
+    "start_date_local": "2026-11-28T16:15:06Z",
+    "type": "Tennis",
+    "year": 2026
   }
 ]
