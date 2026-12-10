@@ -4470,5 +4470,18 @@
     "start_date_local": "2026-12-05T17:06:30Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 1500.0,
+    "elevation_gain": 0.0,
+    "id": "21280715486",
+    "moving_time": 1262.0,
+    "name": "Morning gym",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-09T08:10:00Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
