@@ -4483,5 +4483,18 @@
     "start_date_local": "2026-12-09T08:10:00Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 7023.5,
+    "elevation_gain": 0.0,
+    "id": "21294171006",
+    "moving_time": 3511.0,
+    "name": "Thursday Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-10T14:34:38Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
