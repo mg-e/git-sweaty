@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:31:02.833400+00:00",
+  "generated_at": "2026-12-15T11:56:19.198909+00:00",
   "years": {
     "2025": {
       "Elliptical": {
@@ -2386,6 +2386,15 @@
           "distance": 3240.7,
           "elevation_gain": 13.7,
           "moving_time": 1447.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21342209151"
+          ],
+          "count": 1,
+          "distance": 4900.7,
+          "elevation_gain": 49.8,
+          "moving_time": 1813.0
         }
       },
       "Swim": {
