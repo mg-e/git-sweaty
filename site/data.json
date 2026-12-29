@@ -2463,6 +2463,13 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 10,
+      "subtype": "Pilates",
+      "type": "Pilates",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -3599,6 +3606,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3588.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21492426812"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3600.0
         }
       },
       "Ride": {
@@ -5125,7 +5141,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T19:32:37.517202+00:00",
+  "generated_at": "2026-12-29T00:08:15.428269+00:00",
   "other_bucket": "OtherSports",
   "repo": "mg-e/git-sweaty",
   "source": "strava",
